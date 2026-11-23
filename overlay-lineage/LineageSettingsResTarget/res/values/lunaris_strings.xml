@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="low_battery_dialogs_summary" translatable="false">5000 mAh</string>
+    <string name="lunaris_processor_code_message" translatable="false">MediaTek Dimensity 7300 (MT6878)</string>
+    <string name="lunaris_battery_type_message" translatable="false">5000 mAh</string>
+    <string name="lunaris_screen_message" translatable="false">6.67\" AMOLED • 1080 x 2400 • 120 Hz</string>
+    <string name="use_gpu_for_screen_composition_summary" translatable="false">6.67\" AMOLED • 1080 x 2400 • 120 Hz</string>
+    <string name="power_insight_battery_alarm_summary" translatable="false">5000 mAh</string>
+</resources>
