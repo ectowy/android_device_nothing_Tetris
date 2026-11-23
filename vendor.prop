@@ -10,8 +10,8 @@ ro.vendor.usb.kpoc_adb=0
 aaudio.mmap_exclusive_policy=2
 aaudio.mmap_policy=2
 audio.deep_buffer.media=true
-audio.offload.min.duration.secs=30
-audio.offload.video=true
+# audio.offload.min.duration.secs=30
+# audio.offload.video=true
 persist.bluetooth.a2dp_offload.cap=sbc-aac
 persist.bluetooth.a2dp_offload.disabled=false
 persist.vendor.audio.usb.offload=true
@@ -472,3 +472,6 @@ ro.zram.periodic_wb_delay_hours=24
 
 # Zygote
 zygote.critical_window.minute=10
+
+# Fix Lockscreen Pulse Visualizer on MTK (route music through software mix)
+audio.offload.disable=true

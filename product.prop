@@ -60,3 +60,6 @@ mmd.zram.writeback.max_idle_seconds=86400
 mmd.zram.writeback.min_idle_seconds=0
 mmd.zram.writeback.use_nr_tags_prop=true
 ro.zram_backing_device_min_free_mb=1536
+
+# Lunaris Maintainer
+ro.lunaris.maintainer=ZULH_SHAH
