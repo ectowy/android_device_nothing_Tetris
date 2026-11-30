@@ -80,6 +80,30 @@
       "ResetOnInit": true
     },
     {
+      "Name": "GpuPwrLevel",
+      "Path": "/proc/gpufreqv2/fix_target_opp_index",
+      "Values": [
+        "-1"
+      ],
+      "ResetOnInit": true,
+      "DefaultIndex": 0,
+      "Comments": [
+        "Release the previous GPU constraint at startup; let DVFS select the operating frequency."
+      ]
+    },
+    {
+      "Name": "GpuMinFreq",
+      "Path": "/sys/kernel/ged/hal/custom_boost_gpu_freq",
+      "Values": [
+        "-1"
+      ],
+      "DefaultIndex": 0,
+      "ResetOnInit": true,
+      "Comments": [
+        "Release the previous GPU constraint at startup; let DVFS select the operating frequency."
+      ]
+    },
+    {
       "Name": "GpuUiMinFreq",
       "Path": "/proc/gpufreqv2/limit_table",
       "Values": [

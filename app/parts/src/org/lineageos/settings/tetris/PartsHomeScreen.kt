@@ -7,7 +7,7 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.AutoAwesome
+import androidx.compose.material.icons.filled.Brightness6
 import androidx.compose.material.icons.filled.DeviceThermostat
 import androidx.compose.material.icons.filled.DeveloperBoard
 import androidx.compose.material.icons.filled.BatteryChargingFull
@@ -29,7 +29,7 @@ import org.lineageos.settings.tetris.ui.PartsPreferenceGroup
 import org.lineageos.settings.tetris.ui.PartsScaffold
 
 @Composable
-fun PartsHomeScreen(onNavigate: (String) -> Unit) {
+fun PartsHomeScreen(onBack: () -> Unit, onNavigate: (String) -> Unit) {
     val context = LocalContext.current
     val repository = remember(context) { DeviceInfoRepository(context) }
     val capacity by produceState<DeviceCapacity?>(null, repository) {
@@ -38,7 +38,7 @@ fun PartsHomeScreen(onNavigate: (String) -> Unit) {
 
     PartsScaffold(
         title = stringResource(R.string.parts_title),
-        expandedHeight = 184.dp,
+        onBack = onBack,
     ) { padding ->
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
@@ -68,10 +68,10 @@ fun PartsHomeScreen(onNavigate: (String) -> Unit) {
                         onClick = { onNavigate("gpu") },
                     )
                     PartsPreference(
-                        title = stringResource(R.string.parts_adaptive_title),
-                        summary = stringResource(R.string.parts_adaptive_summary),
-                        icon = Icons.Filled.AutoAwesome,
-                        onClick = { onNavigate("adaptive") },
+                        title = stringResource(R.string.parts_display_title),
+                        summary = stringResource(R.string.parts_display_summary),
+                        icon = Icons.Filled.Brightness6,
+                        onClick = { onNavigate("display") },
                     )
                     PartsPreference(
                         title = stringResource(R.string.parts_memory_title),
