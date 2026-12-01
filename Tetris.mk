@@ -13,7 +13,7 @@ TARGET_AVB_DISABLE_DM_VERITY := true
 $(call inherit-product, device/nothing/Tetris/device.mk)
 
 # Inherit common LineageOS configuration.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
 PRODUCT_NAME := lineage_Tetris
 PRODUCT_DEVICE := Tetris
