@@ -37,4 +37,3 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 
 -include vendor/lineage-priv/keys/keys.mk
 ASCP_MAINTAINER := ectowyy
-WITH_REVANCED := false
