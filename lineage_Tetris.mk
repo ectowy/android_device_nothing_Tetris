@@ -13,7 +13,7 @@ TARGET_AVB_DISABLE_DM_VERITY := true
 $(call inherit-product, device/nothing/Tetris/device.mk)
 
 # Inherit common LineageOS configuration.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/aicp/config/common_full_phone.mk)
 
 PRODUCT_NAME := lineage_Tetris
 PRODUCT_DEVICE := Tetris
@@ -25,7 +25,7 @@ PRODUCT_GMS_CLIENTID_BASE := android-nothing
 
 DEVICE_CODENAME := Tetris
 
-TARGET_UNOFFICIAL_BUILD_ID := ZULH_SHAH
+TARGET_UNOFFICIAL_BUILD_ID := ectowyy
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="sys_mssi_64_64only_ww_armv82-user 16 BP2A.250605.031.A3 2606151652 release-keys" \
@@ -35,16 +35,4 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemDevice=$(DEVICE_CODENAME) \
     SystemName=$(DEVICE_CODENAME)
 
-# Lunaris AOSP Flags
-WITH_GMS := true
-WITH_PIXEL_LAUNCHER := true
-TARGET_CUSTOM_UDFPS := true
-TARGET_USE_MAPS := true
-TARGET_USE_FILES := true
-SURFACE_FLINGER_BOOST := true
-USE_REALITY_ENGINE := false
-LUNARIS_BUILD_TYPE := UNOFFICIAL
-TARGET_USE_GPHOTOS := true
 
-
-TARGET_BOOT_ANIMATION_RES := 1080

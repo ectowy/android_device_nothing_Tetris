@@ -48,5 +48,3 @@ ro.opa.eligible_device=true
 # zRAM
 ro.zram_backing_device_min_free_mb=1536
 
-# Lunaris Maintainer
-ro.lunaris.maintainer=ZULH_SHAH
