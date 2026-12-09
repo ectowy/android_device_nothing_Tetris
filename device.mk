@@ -393,6 +393,8 @@ $(call inherit-product, vendor/nothing/Tetris/Tetris-vendor.mk)
 $(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
 $(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
 
+# BCR
+$(call inherit-product, vendor/bcr/bcr.mk)
 
 # Face Unlock
 # TARGET_FACE_UNLOCK_SUPPORTED := true
