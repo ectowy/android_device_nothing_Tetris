@@ -392,3 +392,6 @@ $(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
 PRODUCT_SOURCE_ROOT_DIRS += -hardware/mediatek/interfaces/hardware/netdagent/1.0
 
 PRODUCT_SOURCE_ROOT_DIRS += -hardware/mediatek/interfaces/hardware/lbs/1.0
+
+# Face Unlock
+TARGET_FACE_UNLOCK_SUPPORTED := true
