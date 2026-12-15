@@ -25,13 +25,55 @@ PRODUCT_GMS_CLIENTID_BASE := android-nothing
 
 DEVICE_CODENAME := Tetris
 
-TARGET_UNOFFICIAL_BUILD_ID := Lufrz
+TARGET_UNOFFICIAL_BUILD_ID := ZULH_SHAH
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="sys_mssi_64_64only_ww_armv82-user 16 BP2A.250605.031.A3 2610281606 release-keys" \
     BuildFingerprint=Nothing/Tetris/Tetris:16/BP2A.250605.031.A3/2610281606:user/release-keys \
-    BuildSystemFingerprint=alps/sys_mssi_64_64only_ww_armv82/mssi_64_64only_ww_armv82:16/BP2A.250605.031.A3/2610281606:user/release-keys \
     DeviceProduct=$(DEVICE_CODENAME) \
     DeviceName=$(DEVICE_CODENAME) \
     SystemDevice=$(DEVICE_CODENAME) \
     SystemName=$(DEVICE_CODENAME)
+
+# Lunaris AOSP Flags
+WITH_GMS := true
+
+LUNARIS_BUILD_TYPE := UNOFFICIAL
+
+# Ship BCR
+WITH_BCR := true
+
+# Enable optimized dexopt tuning (default false, Recomended for highend devices)
+TARGET_OPTIMIZED_DEXOPT := true
+
+# Disable Gphotos
+TARGET_USE_GPHOTOS := false
+
+# Disable blur
+TARGET_ENABLE_BLUR := true
+
+# Ship UDFPS icons and animation 
+TARGET_CUSTOM_UDFPS := true
+
+# Surface flinger boosting (Smoother scrolling, fewer frame drops but Keeps CPU slightly “awake”)
+SURFACE_FLINGER_BOOST := true
+
+# display X reality engine (Do not use in mtk devices)
+USE_REALITY_ENGINE := false 
+
+# advance color
+USE_ADVANCED_DISPLAY_COLOR := true
+
+# Use aosp telephony
+WITH_GMS_COMMS_SUITE := false
+
+# Drop pixel launcher
+WITH_PIXEL_LAUNCHER := true
+
+# Build google maps
+TARGET_USE_MAPS := true
+
+# Build google files
+TARGET_USE_FILES := true
+
+TARGET_BOOT_ANIMATION_RES := 1080
