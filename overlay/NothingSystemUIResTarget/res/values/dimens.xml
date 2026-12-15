@@ -34,4 +34,7 @@
     <!-- Microns/ums (1000 um = 1mm) per pixel for the given device. If unspecified, UI that
          relies on this value will not be sized correctly. -->
     <item name="pixel_pitch" format="float" type="dimen">64.47</item>
+
+    <!-- Define bottom margin spacing for Dynamic Bar -->
+    <dimen name="ax_dynamic_bar_keyguard_chip_extra_bottom_margin">310px</dimen>
 </resources>
