@@ -175,6 +175,7 @@ PRODUCT_PACKAGES += \
 # Init
 PRODUCT_PACKAGES += \
     chipinfo \
+    fstab.enableswap \
     fstab.mt6878 \
     fstab.mt6878.vendor_ramdisk \
     fstab.postinstall_avb \
@@ -246,7 +247,8 @@ PRODUCT_PACKAGES += \
     NothingFrameworksResTarget \
     NothingLauncher3ResTarget \
     NothingSettingsResTarget \
-    NothingSystemUIResTarget
+    NothingSystemUIResTarget \
+    NothingUpdaterResTarget
 
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
@@ -334,6 +336,7 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/google/interfaces \
     hardware/google/pixel/pixelstats \
+    hardware/google/pixel \
     hardware/google/pixel/power-libperfmgr \
     hardware/google/pixel/thermal \
     hardware/mediatek \
@@ -389,3 +392,7 @@ PRODUCT_COPY_FILES += \
 
 # Inherit the proprietary files makefile
 $(call inherit-product, vendor/nothing/Tetris/Tetris-vendor.mk)
+
+# SurfaceFlinger refresh rate categories (60Hz - 120Hz)
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
