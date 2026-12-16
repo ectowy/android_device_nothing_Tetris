@@ -41,7 +41,7 @@ ALPHA_MAINTAINER := ectowyy
 TARGET_HAS_UDFPS := true
 TARGET_SUPPORTS_BLUR := true
 TARGET_BUILD_PACKAGE := 1
-TARGET_EXCLUDES_AUDIOFX := false
+TARGET_EXCLUDES_AUDIOFX := true
 
 -include vendor/lineage-priv/keys/keys.mk
 
