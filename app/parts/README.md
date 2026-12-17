@@ -203,8 +203,7 @@ The platform-signed system_ext app has a dedicated SELinux domain. CPU sysfs
 permissions are scoped to their exact nodes. Only the vendor helper talks to
 the thermal daemon. Product dependencies install the permission XML, init files
 and helper automatically. The Settings entry remains restricted to system
-callers and the primary user. LunarisDolby and the six original README patches
-are unchanged.
+callers and the primary user. The original implementation patches remain unchanged.
 
 Hardware volume-key dispatch now has the scoped `media_session_service` lookup
 permission required by `PhoneWindow` and `MediaSessionManager`. The previous

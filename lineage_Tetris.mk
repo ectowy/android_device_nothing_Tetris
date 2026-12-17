@@ -13,13 +13,15 @@ TARGET_AVB_DISABLE_DM_VERITY := true
 $(call inherit-product, device/nothing/Tetris/device.mk)
 
 # Inherit common LineageOS configuration.
-$(call inherit-product, vendor/alpha/config/common_full_phone.mk)
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 PRODUCT_NAME := lineage_Tetris
 PRODUCT_DEVICE := Tetris
 PRODUCT_BRAND := Nothing
 PRODUCT_MANUFACTURER := Nothing
 PRODUCT_MODEL := A015
+
+TARGET_BOOT_ANIMATION_RES := 1080
 
 PRODUCT_GMS_CLIENTID_BASE := android-nothing
 
@@ -35,14 +37,5 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemDevice=$(DEVICE_CODENAME) \
     SystemName=$(DEVICE_CODENAME)
 
-#Alphadroid Flags
-ALPHA_BUILD_TYPE := Unofficial
-ALPHA_MAINTAINER := ectowyy
-TARGET_HAS_UDFPS := true
-TARGET_SUPPORTS_BLUR := true
-TARGET_BUILD_PACKAGE := 1
-TARGET_EXCLUDES_AUDIOFX := true
-
+# Remove this line if you do not wish to sign or use your own keys.
 -include vendor/lineage-priv/keys/keys.mk
-
-TARGET_BOOT_ANIMATION_RES := 1080
