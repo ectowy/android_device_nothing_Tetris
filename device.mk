@@ -389,9 +389,5 @@ PRODUCT_COPY_FILES += \
 # Inherit the proprietary files makefile
 $(call inherit-product, vendor/nothing/Tetris/Tetris-vendor.mk)
 
-# SurfaceFlinger refresh rate categories (60Hz - 120Hz)
-$(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
-$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
-
 # Face Unlock
 # TARGET_FACE_UNLOCK_SUPPORTED := true
