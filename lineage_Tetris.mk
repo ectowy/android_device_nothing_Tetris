@@ -37,5 +37,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemDevice=$(DEVICE_CODENAME) \
     SystemName=$(DEVICE_CODENAME)
 
+# Copy and paste the script from `readme-inline.md` inside your ROM folder to fix the build.
+
 # Remove this line if you do not wish to sign or use your own keys.
 -include vendor/lineage-priv/keys/keys.mk
