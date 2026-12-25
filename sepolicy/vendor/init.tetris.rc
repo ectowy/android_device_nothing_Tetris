@@ -1,0 +1,6 @@
+# Disable async suspend to prevent AOD Doze freeze
+on boot
+    write /sys/power/pm_async 0
+
+on property:sys.boot_completed=1
+    write /sys/power/pm_async 0
