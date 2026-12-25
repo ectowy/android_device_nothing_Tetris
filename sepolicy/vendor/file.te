@@ -11,3 +11,6 @@ type vendor_goodix_gf_data_file, file_type, data_file_type;
 type vendor_ntf_file, file_type;
 type proc_touchpanel, fs_type, proc_type;
 type vendor_sysfs_touchpanel, fs_type, sysfs_type;
+
+# POWER
+type sysfs_pm_async, fs_type, sysfs_type;
