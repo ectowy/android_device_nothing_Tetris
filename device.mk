@@ -390,4 +390,4 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, vendor/nothing/Tetris/Tetris-vendor.mk)
 
 # Face Unlock
-# TARGET_FACE_UNLOCK_SUPPORTED := true
+TARGET_FACE_UNLOCK_SUPPORTED := true
