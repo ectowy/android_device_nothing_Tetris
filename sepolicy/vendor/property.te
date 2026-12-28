@@ -4,7 +4,7 @@ vendor_restricted_prop(vendor_audio_prop)
 # Camera
 
 # Face
-# vendor_internal_prop(vendor_face_prop)
+vendor_internal_prop(vendor_face_prop)
 
 # Fingerprint
 vendor_internal_prop(vendor_fingerprint_prop)
