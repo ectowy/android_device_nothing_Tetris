@@ -390,4 +390,8 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, vendor/nothing/Tetris/Tetris-vendor.mk)
 
 # Face Unlock
-# TARGET_FACE_UNLOCK_SUPPORTED := true
+TARGET_FACE_UNLOCK_SUPPORTED := true
+
+# SurfaceFlinger refresh rate categories (60Hz - 120Hz)
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)

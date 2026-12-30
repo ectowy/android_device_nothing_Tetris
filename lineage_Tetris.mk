@@ -36,5 +36,25 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceName=$(DEVICE_CODENAME) \
     SystemDevice=$(DEVICE_CODENAME) \
     SystemName=$(DEVICE_CODENAME)
+
 # Remove this line if you do not wish to sign or use your own keys.
 -include vendor/lineage-priv/keys/keys.mk
+
+# Lunaris AOSP Flags
+WITH_GMS := false
+LUNARIS_BUILD_TYPE := UNOFFICIAL
+
+# Ship BCR
+WITH_BCR := true
+
+# Disable blur
+TARGET_ENABLE_BLUR := true
+
+# Ship UDFPS icons and animation 
+TARGET_CUSTOM_UDFPS := true
+
+# Surface flinger boosting (Smoother scrolling, fewer frame drops but Keeps CPU slightly “awake”)
+SURFACE_FLINGER_BOOST := true
+
+# display X reality engine (Do not use in mtk devices)
+USE_REALITY_ENGINE := false
